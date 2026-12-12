@@ -1,0 +1,11 @@
+row_0,test,train,valid
+Hardhat,110,3145,79
+Mask,28,1651,20
+NO-Hardhat,41,2317,68
+NO-Mask,79,3097,74
+NO-Safety Vest,90,3962,105
+Person,174,9532,165
+Safety Cone,92,3366,44
+Safety Vest,61,3033,41
+machinery,44,5245,55
+vehicle,41,1545,42

@@ -1,0 +1,4 @@
+split,images_before,images_after,objects_before,objects_after,negative
+test,82,82,760,760,8
+train,2605,2605,36895,36893,6
+valid,114,113,697,693,10
