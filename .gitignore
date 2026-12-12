@@ -6,3 +6,7 @@ data/
 .env
 kaggle.json
 !models/best.pt
+
+# Datasets
+data/raw/
+data/processed/
